@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+pypdf
+sentence-transformers
+transformers
+torch
+# optional: use Gemini for answers by setting GEMINI_API_KEY
+# google-genai
